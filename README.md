@@ -92,7 +92,7 @@ crates/voice-core
   ├── resample.rs      线性插值重采样到 48 kHz
   └── session.rs       网络线程（打洞/保活/转发）+ 编码发送线程
 crates/voice-cli       无界面验证程序
-scripts                双实例互通测试 / 回应码兜底测试 / 窗口截图 / 界面 mock
+scripts                双实例互通测试 / 回应码兜底测试 / 窗口截图 / 界面 mock / 更新检查探测
 ```
 
 音频路径：麦克风 → cpal → 单声道 i16 → 重采样 48 kHz → 输入增益 → Opus(20 ms) → UDP 单播
